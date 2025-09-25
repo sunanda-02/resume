@@ -1,0 +1,33 @@
+body{
+    background-color: beige;
+    color: white;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: rgb(166, 192, 103) ;
+    color:rgb(23, 22, 22);
+    padding: 20px;
+    text-align: center;
+}
+section{
+    background-color: rgb(186, 229, 229);
+    padding: 20px;
+    color:black;
+    margin: 10px;
+    box-shadow: rgb(194, 177, 153);
+    border-radius: 10px;
+}
+h2{
+    color: rgb(138, 10, 10);
+}
+ul{
+    list-style: square;
+    padding-left: left;
+}
+footer{
+    background-color: rgb(204, 220, 220) ;
+    color:rgb(120, 149, 25);
+    padding: 20px;
+    text-align: center;
+}
